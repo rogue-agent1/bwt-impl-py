@@ -1,0 +1,2 @@
+# bwt-impl-py
+Zero-dependency Python implementation.
